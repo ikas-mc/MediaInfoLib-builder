@@ -1,0 +1,14 @@
+{
+  "dependencies": [
+    {
+      "name": "libmediainfo",
+      "features": ["curl"]
+    },
+    {
+      "name": "curl",
+      "features": [
+        "ssl"
+      ]
+    }
+  ]
+}
